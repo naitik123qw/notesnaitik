@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes Webapp</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"  />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+</head>
+<body>
+    <nav>
+         <i class="fa-solid fa-book"  id="first"></i>
+        <div  id="icon">
+            <h2>My <span>Notes</span></h2>
+            <i class="fa-solid fa-bars" id="menu"></i>
+             <input type="text"  placeholder="Search Notes" class="hide"><i class="fa-solid fa-magnifying-glass" id="moon"></i>
+        </div>
+        <div id="con1">
+            <a href="#nav" id="bh"><i class="fa-solid fa-house"></i>Home</a>
+            <a href="#delete"><i class="fa-solid fa-note-sticky"></i>All Notes</a>
+            <a href="#delete"><i class="fa-solid fa-star"></i>Favorites</a>
+            <a href="#delete"><i class="fa-solid fa-trash"></i>Trash</a>
+        </div>
+        <div id="con2">
+            <input type="text" placeholder="Search Notes" id="take"><i class="fa-solid fa-magnifying-glass" id="moon5"></i>
+            <i class="fa-solid fa-moon" id="moon1" ></i>
+            <i class="fa-regular fa-sun" id="sun"></i>
+            <i class="fa-solid fa-user" id="user" ></i>
+            <i class="fa-solid fa-angle-down"></i>
+        </div>
+    </nav>
+    <article>
+        <span> My Notes WebApp</span>
+        <textarea placeholder="Write Your Notes Here"></textarea>
+        <button >Clear </button>
+        <button id="btn2"> <i class="fa-solid fa-plus"></i>Add Note</button>
+        <h2> Saved Notes</h2>
+        <p > No New Notes Found</p><i class="fa-regular fa-trash-can " id="delete"></i>
+        <button id="fav">Add to Favourite <i class="fa-regular fa-star"></i></button>
+        <h4>My Projects</h4>
+        <a href="https://naitik-yadav.netlify.app/">portfolio Website</a>
+        <a href="https://travel-naitik.netlify.app/">travel Agency Website</a>
+        <a href="https://todoappnaitik.netlify.app/">Todo Webapp</a>
+    </article>
+     <footer>
+        <div>
+        <h4>
+    &copy; 2026 Naitik Yadav. All Rights Reserved.
+        </h4>
+    </div>
+</footer> 
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
